@@ -1,0 +1,38 @@
+# CampXpress Root Gitignore
+
+# OS & Environment
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.eslintcache
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Backend (C++/CMake)
+backend/build/
+backend/.cache/
+backend/CMakeCache.txt
+backend/CMakeFiles/
+backend/Makefile
+backend/cmake_install.cmake
+backend/compile_commands.json
+backend/omnicampus
+backend/omnicampus.dSYM/
+
+# IDE & Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
